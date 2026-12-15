@@ -134,3 +134,24 @@ The other three project diagrams remain unchanged from Version 11.
 - FairAudit now has one green evaluation feedback arrow.
 - The purple Stage 1 → Stage 2 transition in FairAudit remains unchanged.
 - All other diagrams and portfolio content are unchanged.
+
+## Version 14 — December 2026 research and career refresh
+- Updated profile, Ph.D. completion, employment history, education and research interests.
+- Added four project overview pages and direct publication links; preserved existing case-study diagrams.
+- Added academic CV and refreshed industry résumé (public copies omit telephone number).
+- Corrected conference versus publication dates; manuscripts not yet published are marked separately.
+- Repaired mobile navigation and theme handling on project pages.
+
+## Publishing
+Sign in to the original `giftest` GitHub account with write access to `giftest.github.io`. Upload the contents of this ZIP to the repository root, preserving `assets`, `css`, `js` and `projects`. Do not upload the outer ZIP as a file. Commit the changes to the branch used by GitHub Pages (normally `main`); confirm the Pages settings and check the live site after deployment. If you cannot recover access, keep the ZIP as a backup; the original URL cannot be updated without write access.
+
+Review the remaining publication entries in the CV and manuscript statuses before making the site public. Existing project descriptions are retained; older self-reported results should be confirmed before relying on them in job applications.
+
+## Complete diagram and identity update
+- All nine project pages now have locally stored diagrams. The original five are preserved.
+- AQCID and ZKPF use figures from earlier author manuscripts. QR-FL and quantum-enhanced IDS use clearly labeled conceptual overviews.
+- The homepage displays the locally stored professional photograph provided by Gift A. Nwatuzie (`assets/images/gift-nwatuzie-profile.webp`).
+- Healthcare federated learning is listed as forthcoming, with its online publication record pending. The downloadable CV and résumé retain the previously verified acceptance status.
+
+### Deploy
+Extract this ZIP, then upload the CONTENTS of the extracted folder to the existing GitHub repository root on the main branch. Do not upload the ZIP itself or delete the repository.
